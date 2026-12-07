@@ -5,7 +5,11 @@ import io
 
 @st.dialog("share class link")
 def share_subject_dialog(subject_name, subject_code):
+<<<<<<< HEAD
     app_domain = "superclassnova.streamlit.app"
+=======
+    app_domain = "classnova-main.streamlit.app"
+>>>>>>> 1c5adfb087ecbb09e368371ae1e7271e631ad088
     join_url = f"{app_domain}/?join-code={subject_code}"
 
     st.header("Scan to join")
