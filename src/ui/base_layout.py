@@ -1,4 +1,3 @@
-
 import streamlit as st
 
 
@@ -125,6 +124,15 @@ def style_base_layout():
                 padding: 10px 20px !important;
                 border: none !important;
                 transition: transform 0.25s ease-in-out !important;
+            }
+
+            /* Keep button text white (override global black text rule) */
+
+            .stApp button,
+            .stApp button *,
+            .stApp button [data-testid="stMarkdownContainer"],
+            .stApp button [data-testid="stMarkdownContainer"] * {
+                color: #FFFFFF !important;
             }
 
             /* Button hover effect */
